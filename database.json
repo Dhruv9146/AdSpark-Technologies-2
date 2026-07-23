@@ -1,0 +1,866 @@
+{
+  "services": [
+    {
+      "id": "custom-software",
+      "title": "Custom Software Development",
+      "icon": "Cpu",
+      "shortDesc": "Tailor-made software architectures engineered to streamline operations and scale with your enterprise growth.",
+      "description": "We construct secure, high-performing, and highly available bespoke software. From high-throughput backend services to cloud-native microservices, our architectures are built to adapt. We leverage state-of-the-art software engineering principles to ensure your proprietary logic is robustly implemented, completely auditable, and seamlessly expandable.",
+      "category": "Software Engineering"
+    },
+    {
+      "id": "web-dev",
+      "title": "Website Development",
+      "icon": "CodeXml",
+      "shortDesc": "Polished, responsive, and ultra-fast web platforms using leading frameworks to represent your brand online.",
+      "description": "Our websites combine premium aesthetics with modern performance benchmarks. Leveraging static generation, server-side rendering, and responsive grid layouts, we build secure digital spaces. Optimized for fast content loading, screen responsiveness, and conversion rate efficiency.",
+      "category": "Web Development"
+    },
+    {
+      "id": "mobile-apps",
+      "title": "Mobile App Development",
+      "icon": "Smartphone",
+      "shortDesc": "Immersive native and cross-platform mobile apps built for seamless iOS and Android deployments.",
+      "description": "We craft high-fidelity mobile experiences using React Native and Flutter, ensuring native performance and consistent UI across devices. Integrated with hardware features, biometric secure authentication, local storage mechanisms, and push notifications, your app stays active and secure.",
+      "category": "Mobile Apps"
+    },
+    {
+      "id": "ui-ux-design",
+      "title": "UI/UX Design",
+      "icon": "Palette",
+      "shortDesc": "User-centric wireframes, beautiful high-fidelity designs, and engaging interactive prototypes.",
+      "description": "Design is not just what it looks like, but how it behaves. We perform thorough user research, develop structured design languages, and deliver high-contrast, fully interactive Figma layouts. Every viewport is planned for intuitive flow, visual hierarchy, and delightful micro-interactions.",
+      "category": "Creative Design"
+    },
+    {
+      "id": "digital-marketing",
+      "title": "Digital Marketing",
+      "icon": "Megaphone",
+      "shortDesc": "Strategic social media, ad campaigns, and brand storytelling that generates qualified leads.",
+      "description": "Expand your company reach through targeted digital campaigns. We compile market research data, manage high-yield advertising spend across social/search platforms, and orchestrate automated client nurturing pipelines to maximize ROI and lower customer acquisition costs.",
+      "category": "Marketing"
+    },
+    {
+      "id": "seo-services",
+      "title": "SEO Services",
+      "icon": "SearchCode",
+      "shortDesc": "Maximize search engine visibility, raise organic keyword rankings, and attract organic web traffic.",
+      "description": "We conduct comprehensive keyword exploration, fix technical crawler issues, establish secure sitemap structures, and optimize content semantics. Our data-driven search optimization audits help move your services to Page 1 rankings to increase your natural conversion pipeline.",
+      "category": "Marketing"
+    },
+    {
+      "id": "ecommerce-dev",
+      "title": "E-Commerce Development",
+      "icon": "ShoppingBag",
+      "shortDesc": "Highly scalable digital storefronts, checkout engines, and inventory integrations.",
+      "description": "We build transactional digital stores engineered to process credit secure gateways easily. Equipped with granular product configuration matrices, dynamic coupon rules, modern shopping cart sync, tax auto-calculation, and multi-tier logistics integrations.",
+      "category": "Web Development"
+    },
+    {
+      "id": "erp-crm-dev",
+      "title": "ERP & CRM Development",
+      "icon": "Network",
+      "shortDesc": "Internal enterprise business planning, workforce modules, CRM funnels, and tracking.",
+      "description": "Consolidate your resource monitoring. We develop dedicated ERP dashboards mapping client relations, team scheduling, supply chains, invoicing histories, and client interaction records, completely customized around your existing business logic.",
+      "category": "Enterprise Solutions"
+    },
+    {
+      "id": "cloud-solutions",
+      "title": "Cloud Solutions",
+      "icon": "Cloud",
+      "shortDesc": "Secure cloud migration, scalable server cluster configurations, and active auto-scaling support.",
+      "description": "Migrate with absolute confidence. We arrange serverless instances, distribute traffic via global content delivery networks, structure Virtual Private Clouds, and coordinate active monitoring to keep your web services safe, available, and highly performant.",
+      "category": "Cloud Infrastructure"
+    },
+    {
+      "id": "api-integration",
+      "title": "API Integration",
+      "icon": "Link2",
+      "shortDesc": "Connect third-party secure systems, CRM platforms, legacy databases, and visual streams.",
+      "description": "We unify fragmented digital systems. Our team constructs tailored API integrations using standard REST/GraphQL interfaces with strict token validations, rate limits, and failure fallback modes, ensuring your platforms exchange critical info without delay.",
+      "category": "Software Engineering"
+    },
+    {
+      "id": "ai-automation",
+      "title": "AI & Automation",
+      "icon": "BrainCircuit",
+      "shortDesc": "Dynamic LLM prompts, automated task procedures, intelligent chatbots, and predictive algorithms.",
+      "description": "Implement AI inside your operations. We build pipelines featuring advanced Large Language Models, document semantic search agents, conversational support helpers, and background data classification triggers, removing mundane administrative workloads.",
+      "category": "AI Engineering"
+    },
+    {
+      "id": "data-analytics",
+      "title": "Data Analytics",
+      "icon": "BarChart3",
+      "shortDesc": "Dynamic enterprise tracking, interactive chart dashboards, and automated report generators.",
+      "description": "We turn digital data points into understandable maps. By implementing comprehensive tracking layers, aggregating raw client behaviors, and assembling responsive graphs, we enable managers to form business decisions supported by clean metrics.",
+      "category": "Enterprise Solutions"
+    },
+    {
+      "id": "it-consulting",
+      "title": "IT Consulting",
+      "icon": "HeartHandshake",
+      "shortDesc": "Strategic design auditing, cloud optimization consultations, and digital security planning.",
+      "description": "Align your digital spend with company objectives. We audit server overhead logs, inspect existing code bases for common structural bottlenecks, design clear security procedures, and outline software blueprints ready to guide your engineer hires.",
+      "category": "Consulting"
+    },
+    {
+      "id": "maintenance-support",
+      "title": "Maintenance & Support",
+      "icon": "ShieldAlert",
+      "shortDesc": "24/7 server health verification, periodic library updates, and security patch deployment.",
+      "description": "We keep your digital assets secure and online. Our support packages provide constant downtime tracking, weekly database backups, active security patching, third-party library maintenance, and immediate bug resolution to guarantee constant application uptime.",
+      "category": "Consulting"
+    }
+  ],
+  "projects": [],
+  "blogs": [],
+  "careers": [],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Eleanor Sterling",
+      "role": "Chief Technology Officer",
+      "company": "Apex Global Ltd",
+      "feedback": "AdSpark Technologies delivered our custom platform ahead of schedule. The engineering team is incredibly meticulous and their attention to technical detail is unrivaled.",
+      "rating": 5
+    },
+    {
+      "id": "test-2",
+      "name": "Marcus Brody",
+      "role": "VP of Digital Growth",
+      "company": "NovaCare Clinics",
+      "feedback": "The custom system they crafted has completely unified our team coordination. Workflow intake procedures are 40% faster now and the custom interfaces are delightfully intuitive.",
+      "rating": 5
+    },
+    {
+      "id": "test-3",
+      "name": "Aria Thompson",
+      "role": "Founder & CEO",
+      "company": "DecentraHold Inc",
+      "feedback": "We wanted a high-end dynamic analytics system. AdSpark listened, planned perfectly, and delivered a clean icon-based dashboard that has blown away our clients.",
+      "rating": 5
+    }
+  ],
+  "clients": [
+    {
+      "id": "cli-1",
+      "name": "Apex Global",
+      "logo": "🌐 Apex Global"
+    },
+    {
+      "id": "cli-2",
+      "name": "NovaCare Clinics",
+      "logo": "🏥 NovaCare Clinics"
+    },
+    {
+      "id": "cli-3",
+      "name": "DecentraHold",
+      "logo": "⛓️ DecentraHold"
+    },
+    {
+      "id": "cli-4",
+      "name": "Vanguard Realty",
+      "logo": "🏢 Vanguard Realty"
+    },
+    {
+      "id": "cli-5",
+      "name": "Solis Energy",
+      "logo": "⚡ Solis Energy"
+    }
+  ],
+  "gallery": [],
+  "team": [],
+  "invoices": [],
+  "seo": {
+    "metaTitle": "AdSpark Technologies | Corporate Software & Web Engineering Solutions",
+    "metaKeywords": "Custom Software, Web Development, Cloud Solutions, ERP Development, AI Systems, UI/UX Design, IT Company",
+    "metaDesc": "AdSpark Technologies is a leading Software Development company engineering custom applications, e-commerce storefronts, cloud infrastructures, and LLM integrations.",
+    "ogTitle": "AdSpark Technologies | Enterprise Digital Engineering",
+    "ogDesc": "Bespoke corporate software, responsive web portals, and reliable cloud solutions designed to fuel system performance and enterprise growth.",
+    "ogImage": "",
+    "twitterCard": "summary"
+  },
+  "settings": {
+    "companyName": "AdSpark Technologies",
+    "logoText": "AdSpark",
+    "contactEmail": "adsparktechnologies01@gmail.com",
+    "contactPhone": "+91 8421038918",
+    "address": "CIDCO, Chhatrapati Sambhajinagar - 431001, Maharashtra, India",
+    "workingHours": "Mon - Sat: 9:00 AM - 6:00 PM (IST)",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=CIDCO%2C%20Chhatrapati%20Sambhajinagar%20-%20431001%2C%20Maharashtra%2C%20India&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "socialLinks": {
+      "facebook": "https://facebook.com/adsparktech",
+      "twitter": "https://twitter.com/adsparktech",
+      "linkedin": "https://linkedin.com/company/adsparktech",
+      "instagram": "https://instagram.com/adsparktech",
+      "github": "https://github.com/adsparktech"
+    }
+  },
+  "analytics": {
+    "totalVisitors": 15420,
+    "uniqueVisitors": 9840,
+    "averageSessionDuration": "4m 32s",
+    "bounceRate": "38.4%",
+    "pageViewsByPath": {
+      "/": 8500,
+      "/services": 3200,
+      "/contact": 1900
+    },
+    "monthlyVisitorGrowth": [
+      {
+        "month": "Feb",
+        "visitors": 1100,
+        "views": 2400
+      },
+      {
+        "month": "Mar",
+        "visitors": 1300,
+        "views": 2800
+      },
+      {
+        "month": "Apr",
+        "visitors": 1650,
+        "views": 3500
+      },
+      {
+        "month": "May",
+        "visitors": 2100,
+        "views": 4200
+      },
+      {
+        "month": "Jun",
+        "visitors": 2800,
+        "views": 5600
+      },
+      {
+        "month": "Jul",
+        "visitors": 3420,
+        "views": 6800
+      }
+    ]
+  },
+  "logs": [
+    {
+      "id": "err-1784802565375-83",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "Lead Escalation Triggered",
+      "details": "New lead generated for marathedhruv0@gmail.com (Web Development (React/Next.js))",
+      "level": "ERROR",
+      "category": "SYSTEM",
+      "exactReasonCode": "LEAD_CREATED",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:29:25.375Z",
+      "extraDetails": null
+    },
+    {
+      "id": "log-1784802212559",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:23:32.559Z"
+    },
+    {
+      "id": "err-1784802202592-365",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "Login Failure - Incorrect Password",
+      "details": "Invalid password provided for registered account 'marathedhruv0@gmail.com'. Password hash mismatch.",
+      "level": "ERROR",
+      "category": "AUTH",
+      "exactReasonCode": "INCORRECT_PASSWORD",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:23:22.592Z",
+      "extraDetails": null
+    },
+    {
+      "id": "log-1784801997248",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:19:57.248Z"
+    },
+    {
+      "id": "err-1784801981711-834",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "Login Failure - Incorrect Password",
+      "details": "Invalid password provided for registered account 'marathedhruv0@gmail.com'. Password hash mismatch.",
+      "level": "ERROR",
+      "category": "AUTH",
+      "exactReasonCode": "INCORRECT_PASSWORD",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:19:41.711Z",
+      "extraDetails": null
+    },
+    {
+      "id": "log-1784801694185",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:14:54.185Z"
+    },
+    {
+      "id": "log-1784801037449",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "Failed Login Attempt",
+      "details": "Invalid email or password attempt for marathedhruv0@gmail.com",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:03:57.449Z"
+    },
+    {
+      "id": "log-1784800968938",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Update Admin",
+      "details": "Updated admin details for Dhruv (marathedhruv0@gmail.com)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:02:48.938Z"
+    },
+    {
+      "id": "log-1784800941159",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of Dhruv Marathe to active",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:02:21.159Z"
+    },
+    {
+      "id": "log-1784800939598",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of Dhruv Marathe to disabled",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:02:19.598Z"
+    },
+    {
+      "id": "log-1784800936205",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Update Admin",
+      "details": "Updated admin details for Dhruv Marathe (marathedhruv0@gmail.com)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:02:16.205Z"
+    },
+    {
+      "id": "log-1784800921528",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:02:01.528Z"
+    },
+    {
+      "id": "log-1784800915781",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "Failed Login Attempt",
+      "details": "Invalid email or password attempt for marathedhruv0@gmail.com",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:01:55.781Z"
+    },
+    {
+      "id": "log-1784800882509",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T10:01:22.509Z"
+    },
+    {
+      "id": "log-1784800784770",
+      "adminEmail": "newadmin@adspark.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:59:44.770Z"
+    },
+    {
+      "id": "log-1784800784418",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "Create Admin",
+      "details": "Added new administrator: New Test Admin (newadmin@adspark.com) with role Admin",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:59:44.418Z"
+    },
+    {
+      "id": "log-1784800780890",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:59:40.890Z"
+    },
+    {
+      "id": "log-1784800773619",
+      "adminEmail": "editor@adsparktech.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Editor)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:59:33.619Z"
+    },
+    {
+      "id": "log-1784800768345",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of John Admin to active",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:59:28.345Z"
+    },
+    {
+      "id": "log-1784800768331",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of Sarah Editor to active",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:59:28.331Z"
+    },
+    {
+      "id": "log-1784800768312",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:59:28.312Z"
+    },
+    {
+      "id": "log-1784800760334",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:59:20.334Z"
+    },
+    {
+      "id": "log-1784800757500",
+      "adminEmail": "marathedhruv0@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:59:17.500Z"
+    },
+    {
+      "id": "log-1784800451231",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of Alex Manager to disabled",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:54:11.231Z"
+    },
+    {
+      "id": "log-1784800449000",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of Sarah Editor to disabled",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:54:09.000Z"
+    },
+    {
+      "id": "log-1784800443557",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of John Admin to disabled",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:54:03.557Z"
+    },
+    {
+      "id": "log-1784800427898",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully (Super Admin)",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:53:47.898Z"
+    },
+    {
+      "id": "log-1784799265632",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of Sarah Editor to disabled",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:34:25.632Z"
+    },
+    {
+      "id": "log-1784799265533",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of Sarah Editor to active",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:34:25.533Z"
+    },
+    {
+      "id": "log-1784799265101",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Toggle Admin Status",
+      "details": "Changed status of Sarah Editor to disabled",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:34:25.101Z"
+    },
+    {
+      "id": "log-1784799187906",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully",
+      "ipAddress": "127.0.0.1",
+      "timestamp": "2026-07-23T09:33:07.906Z"
+    },
+    {
+      "id": "log-1784037730779",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "User Authentication",
+      "details": "Admin logged in successfully",
+      "ipAddress": "::1",
+      "timestamp": "2026-07-14T14:02:10.779Z"
+    },
+    {
+      "id": "log-1",
+      "adminEmail": "adsparktechnologies01@gmail.com",
+      "action": "Seed Initial Database",
+      "details": "Pre-populated services and initial settings.",
+      "ipAddress": "::1",
+      "timestamp": "2026-07-13 10:00:00"
+    }
+  ],
+  "applications": [],
+  "messages": [
+    {
+      "id": "msg-1784801061849",
+      "name": "Dhruv Marathe",
+      "phone": "8421038918",
+      "email": "marathedhruv0@gmail.com",
+      "company": "N/A",
+      "service": "Custom Software Development",
+      "budget": "$10,000 - $25,000",
+      "subject": "Enquiry: Custom Software Development (Individual)",
+      "message": "jj",
+      "status": "Unread",
+      "submittedAt": "2026-07-23T10:04:21.849Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "location": "Online Submission"
+    },
+    {
+      "id": "msg-1784799157351",
+      "name": "Dhruv Marathe",
+      "phone": "8421038918",
+      "email": "marathedhruv0@gmail.com",
+      "company": "N/A",
+      "service": "SEO Services",
+      "budget": "Under $5,000",
+      "subject": "Enquiry: SEO Services (Individual)",
+      "message": "ddfd",
+      "status": "Unread",
+      "submittedAt": "2026-07-23T09:32:37.351Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "location": "Online Submission"
+    },
+    {
+      "id": "msg-1784798886893",
+      "name": "Dhruv Marathe",
+      "phone": "8421038918",
+      "email": "marathedhruv0@gmail.com",
+      "company": "N/A",
+      "service": "Custom Software Development",
+      "budget": "$10,000 - $25,000",
+      "subject": "Enquiry: Custom Software Development (Individual)",
+      "message": "ggf",
+      "status": "Unread",
+      "submittedAt": "2026-07-23T09:28:06.893Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "location": "Online Submission"
+    },
+    {
+      "id": "msg-1",
+      "name": "Robert Chen",
+      "email": "robert@apex.com",
+      "subject": "Request for Custom Systems Proposal",
+      "message": "Hello AdSpark, we are looking to replace our legacy pipeline with a bespoke, fast internal React system. Let us set up an introductory discussion.",
+      "status": "Unread",
+      "submittedAt": "2026-07-12 09:15:00"
+    }
+  ],
+  "contact_requests": [
+    {
+      "id": "msg-1784801061849",
+      "name": "Dhruv Marathe",
+      "phone": "8421038918",
+      "email": "marathedhruv0@gmail.com",
+      "company": "N/A",
+      "service": "Custom Software Development",
+      "budget": "$10,000 - $25,000",
+      "subject": "Enquiry: Custom Software Development (Individual)",
+      "message": "jj",
+      "status": "Unread",
+      "submittedAt": "2026-07-23T10:04:21.849Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "location": "Online Submission"
+    },
+    {
+      "id": "msg-1784799157351",
+      "name": "Dhruv Marathe",
+      "phone": "8421038918",
+      "email": "marathedhruv0@gmail.com",
+      "company": "N/A",
+      "service": "SEO Services",
+      "budget": "Under $5,000",
+      "subject": "Enquiry: SEO Services (Individual)",
+      "message": "ddfd",
+      "status": "Unread",
+      "submittedAt": "2026-07-23T09:32:37.351Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "location": "Online Submission"
+    },
+    {
+      "id": "msg-1784798886893",
+      "name": "Dhruv Marathe",
+      "phone": "8421038918",
+      "email": "marathedhruv0@gmail.com",
+      "company": "N/A",
+      "service": "Custom Software Development",
+      "budget": "$10,000 - $25,000",
+      "subject": "Enquiry: Custom Software Development (Individual)",
+      "message": "ggf",
+      "status": "Unread",
+      "submittedAt": "2026-07-23T09:28:06.893Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "location": "Online Submission"
+    },
+    {
+      "id": "msg-1",
+      "name": "Robert Chen",
+      "email": "robert@apex.com",
+      "subject": "Request for Custom Systems Proposal",
+      "message": "Hello AdSpark, we are looking to replace our legacy pipeline with a bespoke, fast internal React system. Let us set up an introductory discussion.",
+      "status": "Unread",
+      "submittedAt": "2026-07-12 09:15:00"
+    }
+  ],
+  "proposal_requests": [
+    {
+      "id": "prop-1",
+      "name": "Robert Chen",
+      "email": "robert@apex.com",
+      "subject": "Enterprise ERP Workflow Automation",
+      "message": "We are looking to develop a custom ERP pipeline to automate our supply chain operations and sync with our legacy PostgreSQL databases.",
+      "status": "Unread",
+      "submittedAt": "2026-07-23T09:13:55.751Z"
+    }
+  ],
+  "subscribers": [
+    {
+      "id": "sub-1",
+      "email": "newsletter@partner.io",
+      "subscribedAt": "2026-07-11 12:00:00",
+      "status": "Active"
+    }
+  ],
+  "admins": [
+    {
+      "id": "usr-dhruv",
+      "name": "Dhruv",
+      "email": "marathedhruv0@gmail.com",
+      "role": "Super Admin",
+      "status": "active",
+      "lastLoginAt": "2026-07-23T09:59:40.889Z",
+      "lastLoginIp": "127.0.0.1"
+    },
+    {
+      "id": "usr-1",
+      "name": "Dhruv Marathe",
+      "email": "adsparktechnologies01@gmail.com",
+      "role": "Super Admin",
+      "status": "active",
+      "lastLoginAt": "2026-07-23T10:23:32.558Z",
+      "lastLoginIp": "127.0.0.1"
+    },
+    {
+      "id": "usr-2",
+      "name": "John Admin",
+      "email": "admin@adsparktech.com",
+      "role": "Admin",
+      "status": "active",
+      "lastLoginAt": "2026-07-13 15:30:00",
+      "lastLoginIp": "192.168.1.100"
+    },
+    {
+      "id": "usr-3",
+      "name": "Sarah Editor",
+      "email": "editor@adsparktech.com",
+      "role": "Editor",
+      "status": "active",
+      "lastLoginAt": "2026-07-23T09:59:33.618Z",
+      "lastLoginIp": "127.0.0.1"
+    },
+    {
+      "id": "usr-4",
+      "name": "Alex Manager",
+      "email": "manager@adsparktech.com",
+      "role": "Manager",
+      "status": "disabled",
+      "lastLoginAt": "2026-07-12 09:45:00",
+      "lastLoginIp": "192.168.1.103"
+    },
+    {
+      "id": "b53eb76c-0176-4400-b88d-3db43716f039",
+      "name": "New Test Admin",
+      "email": "newadmin@adspark.com",
+      "role": "Admin",
+      "status": "active",
+      "profilePhoto": "https://api.dicebear.com/7.x/initials/svg?seed=New%20Test%20Admin",
+      "lastLoginAt": "2026-07-23T09:59:44.769Z",
+      "lastLoginIp": "127.0.0.1"
+    }
+  ],
+  "systemEmails": [
+    {
+      "id": "em-1784801062046",
+      "to": "adsparktechnologies01@gmail.com",
+      "subject": "[NEW ENQUIRY] Enquiry: Custom Software Development (Individual) - Dhruv Marathe",
+      "body": "NEW CONTACT ENQUIRY SUBMISSION\n\nCustomer Details:\n- Name: Dhruv Marathe\n- Phone: 8421038918\n- Email: marathedhruv0@gmail.com\n- Company: N/A\n- Service Interested In: Custom Software Development\n- Estimated Budget: $10,000 - $25,000\n\nSubmission Metadata:\n- Date/Time: 2026-07-23T10:04:21.849Z\n- IP Address: 127.0.0.1\n- Browser Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\n- Location: Online Submission\n\nMessage / Specifications:\njj\n\n---\nAdSpark Technologies Customer Relations Portal",
+      "sentAt": "2026-07-23T10:04:22.046Z"
+    },
+    {
+      "id": "em-1784799157550",
+      "to": "adsparktechnologies01@gmail.com",
+      "subject": "[NEW ENQUIRY] Enquiry: SEO Services (Individual) - Dhruv Marathe",
+      "body": "NEW CONTACT ENQUIRY SUBMISSION\n\nCustomer Details:\n- Name: Dhruv Marathe\n- Phone: 8421038918\n- Email: marathedhruv0@gmail.com\n- Company: N/A\n- Service Interested In: SEO Services\n- Estimated Budget: Under $5,000\n\nSubmission Metadata:\n- Date/Time: 2026-07-23T09:32:37.351Z\n- IP Address: 127.0.0.1\n- Browser Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\n- Location: Online Submission\n\nMessage / Specifications:\nddfd\n\n---\nAdSpark Technologies Customer Relations Portal",
+      "sentAt": "2026-07-23T09:32:37.550Z"
+    },
+    {
+      "id": "em-1784798887066",
+      "to": "adsparktechnologies01@gmail.com",
+      "subject": "[NEW ENQUIRY] Enquiry: Custom Software Development (Individual) - Dhruv Marathe",
+      "body": "NEW CONTACT ENQUIRY SUBMISSION\n\nCustomer Details:\n- Name: Dhruv Marathe\n- Phone: 8421038918\n- Email: marathedhruv0@gmail.com\n- Company: N/A\n- Service Interested In: Custom Software Development\n- Estimated Budget: $10,000 - $25,000\n\nSubmission Metadata:\n- Date/Time: 2026-07-23T09:28:06.893Z\n- IP Address: 127.0.0.1\n- Browser Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\n- Location: Online Submission\n\nMessage / Specifications:\nggf\n\n---\nAdSpark Technologies Customer Relations Portal",
+      "sentAt": "2026-07-23T09:28:07.066Z"
+    },
+    {
+      "id": "em-1",
+      "to": "info@adsparktech.com",
+      "subject": "New Application Received: Senior Developer",
+      "body": "Jane Doe has submitted an application for Senior Full-Stack TypeScript Developer. Read cover letter inside Admin Careers application section.",
+      "sentAt": "2026-07-14T13:51:08.191Z"
+    }
+  ],
+  "adminCredentials": [
+    {
+      "email": "marathedhruv0@gmail.com",
+      "passwordHash": "$2b$10$6IcO8nEIENZ6O8YHhRrJTOBErljgXvS5WDPOfJN3HLd72y6NHMUfa",
+      "salt": ""
+    },
+    {
+      "email": "adsparktechnologies01@gmail.com",
+      "passwordHash": "$2b$10$t1/zOQvfbnB0db.PWXiH2.n35dcEFa7LsNsl7yAKB3TnvWX27adKa",
+      "salt": ""
+    },
+    {
+      "email": "admin@adsparktech.com",
+      "passwordHash": "$2b$10$hSSIokTqBCuZpV444mytPu1c4R6yAKlsvjgcZKweIJ3U/d9j/sgI6",
+      "salt": ""
+    },
+    {
+      "email": "editor@adsparktech.com",
+      "passwordHash": "$2b$10$PTiXVgiU5n4ifa.6RSlSROEdVm277hjDuokl03P2ZvBMa.IhaCfqC",
+      "salt": ""
+    },
+    {
+      "email": "manager@adsparktech.com",
+      "passwordHash": "$2b$10$J.JotRZ9EKH98UwG6FhNuOmry6Av3UhdQ/Uos.ymSFjXHEj3idiy.",
+      "salt": ""
+    },
+    {
+      "email": "newadmin@adspark.com",
+      "passwordHash": "$2b$10$nObu4kboIms.CWmHWTwENODkbnuIKNd5gHNiszfqu22QCuINGCQC2",
+      "salt": ""
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-1784802565349-166",
+      "name": "Dhruv Marathe",
+      "company": "N/A",
+      "email": "marathedhruv0@gmail.com",
+      "phone": "8421038918",
+      "projectType": "Web Development (React/Next.js)",
+      "budget": "$1,000 - $3,000 (₹75k - ₹2.5L)",
+      "timeline": "1-2 Weeks",
+      "message": "Lead submitted via AI Customer Support Chatbot",
+      "source": "AI Chatbot Escalation",
+      "status": "New Lead",
+      "createdAt": "2026-07-23T10:29:25.349Z"
+    }
+  ],
+  "customerChats": [
+    {
+      "id": "chat-1784802610065-459",
+      "sessionId": "session-1784802509364-1344",
+      "customerName": "Guest User",
+      "customerEmail": "",
+      "customerPhone": "",
+      "language": "en",
+      "status": "active",
+      "assignedTo": "AI Support Bot",
+      "messages": [
+        {
+          "id": "msg-1784802610065",
+          "sender": "user",
+          "text": "Tell me about AdSpark website and mobile app development services.",
+          "timestamp": "2026-07-23T10:30:10.065Z",
+          "fileAttachment": null
+        },
+        {
+          "id": "msg-1784802615437",
+          "sender": "assistant",
+          "text": "At **AdSpark Technologies**, we build high-performance, scalable web and mobile applications tailored to your business needs using modern, industry-leading tech stacks.\n\nHere is an overview of our **Website** and **Mobile App Development** services:\n\n---\n\n### 🌐 1. Website Development\nWe build custom, modern, and SEO-optimized web applications tailored for speed, security, and conversion.\n\n* **Technology Stack:** React.js, Next.js, Node.js, modern CMS platforms, and custom backend APIs.\n* **What We Build:** \n  * Enterprise Corporate Websites\n  * Full-featured E-commerce Platforms\n  * Custom Web Apps, Admin Dashboards & Customer Portals\n* **Pricing Estimate:** **$499 – $2,500+** *(₹35,000 – ₹1.8L+)* depending on scope and functionality.\n\n---\n\n### 📱 2. Mobile App Development\nWe craft native-feeling, high-performance iOS and Android apps designed to deliver an exceptional user experience.\n\n* **Technology Stack:** React Native, Flutter, Firebase, and Cloud Backend Integration.\n* **What We Build:**\n  * Cross-Platform iOS & Android Apps\n  * On-Demand Service Apps & Marketplaces\n  * Enterprise Internal Apps & SaaS Extensions\n* **Pricing Estimate:** **$1,200 – $6,000+** *(₹90,000 – ₹4.5L+)* depending on complexity and third-party integrations.\n\n---\n\n### 🚀 Our Development Process\n1. **Discovery & Wireframing (1-2 Weeks):** Defining specs and creating Figma UI/UX designs.\n2. **Agile Sprint Development (2-6 Weeks):** Regular demos and clean code implementation.\n3. **QA, Security & Deployment (1 Week):** Rigorous testing and seamless store/cloud release.\n\n---\n\n### 💡 Would you like a custom quote or project consultation?\nIf you have a specific project in mind, let us know your requirements or share your budget and timeline. We can schedule a **free 1-on-1 discovery consultation** with our technical leads! \n\nPlease let me know if you would like to proceed or complete our quick **Project Brief Form**, and our team will get back to you promptly.",
+          "timestamp": "2026-07-23T10:30:15.436Z",
+          "requiresLeadForm": false
+        },
+        {
+          "id": "msg-1784802777755",
+          "sender": "user",
+          "text": "plase give me contact no",
+          "timestamp": "2026-07-23T10:32:57.755Z",
+          "fileAttachment": null
+        },
+        {
+          "id": "msg-1784802780242",
+          "sender": "assistant",
+          "text": "You can reach out to **AdSpark Technologies** through the following details:\n\n* **Phone:** +91 8421038918 / +91 7276705870  \n* **Email:** adsparktechnologies01@gmail.com  \n* **Business Hours:** Monday – Saturday: 9:00 AM – 7:00 PM IST *(24/7 emergency support available)*  \n\nIf you are looking for a project estimate, callback, or consultation, feel free to let me know what you need help with!",
+          "timestamp": "2026-07-23T10:33:00.241Z",
+          "requiresLeadForm": true
+        },
+        {
+          "id": "msg-1784802846144",
+          "sender": "user",
+          "text": "no change hai 8421038918 ha aahe",
+          "timestamp": "2026-07-23T10:34:06.144Z",
+          "fileAttachment": null
+        },
+        {
+          "id": "msg-1784802851297",
+          "sender": "assistant",
+          "text": "Thank you! We have noted your contact number: **+91 8421038918**.\n\nOur team at **AdSpark Technologies** will reach out to you shortly to discuss your project requirements and assist you with a consultation or custom quote.\n\nIf you'd like to share any specific project details in advance (such as whether you need a Website, Mobile App, UI/UX Design, or Custom Software), please feel free to tell us here or email us at **adsparktechnologies01@gmail.com**.",
+          "timestamp": "2026-07-23T10:34:11.296Z",
+          "requiresLeadForm": false
+        },
+        {
+          "id": "msg-1784802885799",
+          "sender": "user",
+          "text": "contact no",
+          "timestamp": "2026-07-23T10:34:45.799Z",
+          "fileAttachment": null
+        },
+        {
+          "id": "msg-1784802888293",
+          "sender": "assistant",
+          "text": "You can reach **AdSpark Technologies** at:\n\n📞 **Phone:** +91 8421038918 / +91 7276705870  \n✉️ **Email:** adsparktechnologies01@gmail.com  \n\n⏰ **Business Hours:** Monday – Saturday: 9:00 AM – 7:00 PM IST *(24/7 emergency support available)*\n\nHow can we assist you with your project today?",
+          "timestamp": "2026-07-23T10:34:48.292Z",
+          "requiresLeadForm": true
+        }
+      ],
+      "createdAt": "2026-07-23T10:30:10.065Z",
+      "updatedAt": "2026-07-23T10:34:48.292Z"
+    }
+  ]
+}
